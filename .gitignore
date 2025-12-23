@@ -1,0 +1,26 @@
+# Node / JS dependencies
+**/node_modules
+
+# Build outputs and caches
+**/dist
+**/build
+**/.turbo
+**/.vite
+**/.parcel-cache
+**/.cache
+**/.tmp
+**/.tsbuildinfo
+**/*.tsbuildinfo
+
+# Environment and local config
+**/.env
+**/.env.*
+**/.DS_Store
+**/.vscode
+**/.idea
+*.log
+
+# Coverage / test artifacts
+**/coverage
+**/.nyc_output
+
